@@ -1,0 +1,46 @@
+
+::before
+::after {
+    box-sizing: border-box;
+    border-width: 0;
+    border-style: solid;
+    border-color: #e5e7eb;
+}
+
+:root {
+    color-scheme: light dark;
+    
+    /* Color */
+    --primary-color-light:#FC6DAB;
+    --border-color-light: rgba(0,0,0,0.1);
+    --text-light:black;
+    --bg-color-light: white;
+    --nav-btn-active-color-light:rgb(220,220,220);
+    
+    --primary-color-dark: #ffbbd8;
+    --border-color-dark: rgba(255, 255, 255, 0.1);
+    --text-dark: rgb(225,225,225);
+    --bg-color-dark: rgb(26,26,26);
+    --nav-btn-active-color-dark: rgb(220,220,220);
+
+    /* Layout */
+    --max-width-page: 80rem;
+
+    /* Dark Mode */
+    --primary-color: light-dark(var(--primary-color-light), var(--primary-color-dark));
+    --border-color:light-dark(var(--border-color-light), var(--text-dark));
+    --text-color: light-dark(var(--text-light), var(--text-dark));
+    --bg-color: light-dark(var(--bg-color-light), var(--bg-color-dark));
+    --nav-btn-active-color: light-dark(var(--nav-btn-active-color-light), var(--nav-btn-active-color-dark));
+}
+
+body, h1, p {
+    margin: 0;
+}
+
+body {
+    font-family: "Inter Tight", sans-serif;
+    font-optical-sizing: auto;
+    font-style: normal;
+    background-color: var(--bg-color);
+}

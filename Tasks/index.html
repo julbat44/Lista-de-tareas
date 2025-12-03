@@ -1,0 +1,69 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>HTML</title>
+    <link rel="stylesheet" href="../global.css">
+    <link rel="stylesheet" href="index.css">
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Inter+Tight:ital,wght@0,100..900;1,100..900&display=swap" rel="stylesheet">
+</head>
+<body>
+    <div class="contenedor-principal">
+        <header>
+            <h1>Lista de tareas</h1>
+            <div class="toggle-theme-placeholder">
+                <i class="fas fa-sun"></i>
+            </div>
+        </header>
+        <form class="formulario-agregar has-error">
+            <div class="input-group">
+                <label for="tarea-input">Agregar una tarea</label>
+                <input type="text" id="tarea-input" value="" class="input-error" required>
+                <p class="mensaje-error">Debes agregar una tarea</p>
+            </div>
+        <button type="submit" class="btn-agregar">AGREGAR</button>
+        </form>
+
+        <div class="lista-tareas">
+            <div class="tarea-item">
+                <input type="text" class="tarea1" value="Sacar al perro" readonly disabled>
+                <button id="btn-accion btn-editar">
+                    <ion-icon id="btn-accion btn-editar" name="pencil-outline"></ion-icon>
+                </button>
+                <button id="btn-accion btn-eliminar">
+                    <ion-icon id="btn-accion btn-eliminar" name="trash-outline"></ion-icon>
+                </button>
+            </div>
+        </div>
+
+        <div class="lista-tareas">
+            <div class="tarea-item">
+                <input type="text" class="tarea2" value="Hacer la tarea" readonly disabled>
+                <button id="btn-accion btn-editar">
+                    <ion-icon id="btn-accion btn-editar" name="pencil-outline"></ion-icon>
+                </button>
+                <button id="btn-accion btn-eliminar">
+                    <ion-icon id="btn-accion btn-eliminar" name="trash-outline"></ion-icon>
+                </button>
+            </div>
+        </div>
+
+        <div class="lista-tareas">
+            <div class="tarea-item">
+                <input type="text" class="tarea3" value="Arreglar el carro" readonly disabled>
+                <button id="btn-accion btn-editar">
+                    <ion-icon id="btn-accion btn-editar" name="pencil-outline"></ion-icon>
+                </button>
+                <button id="btn-accion btn-eliminar">
+                    <ion-icon id="btn-accion btn-eliminar" name="trash-outline"></ion-icon>
+                </button>
+            </div>
+        </div>
+    </div>    
+    <script type="module" src="https://unpkg.com/ionicons@7.1.0/dist/ionicons/ionicons.esm.js"></script>
+    <script nomodule src="https://unpkg.com/ionicons@7.1.0/dist/ionicons/ionicons.js"></script>
+</body>
+</html>

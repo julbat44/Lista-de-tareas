@@ -1,0 +1,201 @@
+*{
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+    font-family: sans-serif;
+}
+:root{
+ color-scheme: light dark;    
+    --bg-color: #f0f0f0;
+    --card-bg-color: #ffffff;
+    --text-color: #333;
+    --input-bg: #fff;
+    --input-border-color: #ccc;
+    --btn-crear-bg: #5b73b5;
+    --btn-crear-hover-bg: #4a62a0;
+    --error-color: #e74c3c;
+    --btn-editar-color: #3498db;
+    --btn-eliminar-color: #e74c3c;
+    
+   
+    --bg-color-dark: #2c3e50;
+    --card-bg-dark: #34495e;
+    --text-color-dark: #ecf0f1;
+    --input-bg-dark: #446077;
+    --input-border-dark: #7f8c8d;
+}
+body{
+    font-family: "Inter Tight", sans-serif;
+    font-optical-sizing: auto;
+    font-style: normal;
+    height: 100%;
+    margin: 0;
+    padding: 0;
+    overflow: hidden;
+    background-color: var(--bg-color);
+    color: var(--text-color);
+    transition: background-color 0.3s, color 0.3s;
+}
+.contenedor-principal{
+    display: flex;
+    flex-direction: column;
+    max-width: 600px;
+    margin: 0 auto;
+    padding: 20px;
+    background-color: var(--card-bg-color);
+    box-shadow: 0 0 10px rgba(0,0,0,0.1);
+    height: 100vh;
+    box-sizing: border-box;
+    overflow-y: auto;
+}
+header{
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    margin-bottom: 20px;
+}
+.toggle-theme-placeholder{
+    font-size: 1.5em;
+    color: var(--text-color);
+}
+label{
+    display: block;
+    font-weight: bold;
+    margin-top: 2.4rem;
+}
+.formulario-agregar input{
+    width: 100%;
+    padding: 10px;
+    border: 1px solid var(--input-border-color);
+    border-radius: 4px;
+    box-sizing: border-box;
+    background-color: var(--input-bg);
+    color: var(--text-color);
+}
+.formulario-agregar.has-error .input-error{
+    border: 2px solid var(--error-color);
+}
+.formulario-agregar.has-error .mensaje-error{
+    color: var(--error-color);
+    font-size: 0.9em;
+    margin-top: 5px;
+    visibility: visible;
+}
+.mensaje-error{
+    visibility: hidden;
+    height: 0;
+}
+.btn-agregar{
+    background-color: var(--btn-crear-bg);
+    color: white;
+    padding: 15px;
+    border: none;
+    border-radius: 4px;
+    cursor: pointer;
+    font-size: 1.1em;
+    font-weight: bold;
+    margin-top: 20px;
+    transition: background-color 0.3s;
+    width: 100%;
+}
+.btn-agregar:hover{
+    background-color: var(--btn-crear-hover-bg);
+}
+.tarea-item{
+    display: flex;
+    align-items: center;
+    padding: 10px 0;
+    border-bottom: 1px solid var(--input-border-color);
+}
+.tarea-item input{
+    padding: 8px;
+    border: 1px solid transparent;
+    border-radius: 4px;
+    margin-right: 10px;
+    background-color: var(--input-bg);
+    color: var(--text-color);
+    font-size: 1em;
+}
+.tarea-item .tarea1{
+    width: 35%;
+    font-weight: bold;
+    background-color: transparent;
+    border: none;
+    cursor: default;
+    flex-grow: 1;
+    border: 1px solid var(--input-border-color);
+}
+.tarea-item .tarea2{
+    width: 35%;
+    font-weight: bold;
+    background-color: transparent;
+    border: none;
+    cursor: default;
+    flex-grow: 1;
+    border: 1px solid var(--input-border-color);
+}
+.tarea-item .tarea3{
+    width: 35%;
+    font-weight: bold;
+    background-color: transparent;
+    border: none;
+    cursor: default;
+    flex-grow: 1;
+    border: 1px solid var(--input-border-color);
+}
+.btn-accion{
+    background: none;
+    border: none;
+    cursor: pointer;
+    font-size: 1.1em;
+    margin-left: 5px;
+    padding: 8px;
+    border-radius: 5px;
+    transition: background-color 0.2;
+    line-height: 1;
+}
+btn-editar{
+    color: var(--btn-editar-color);
+}
+.btn-eliminar{
+    color: var(--btn-eliminar-color);
+}
+.btn-accion:hover, .btn-accion:focus, .btn-accion:active{
+    background-color: rgba(0,0,0,0.1);
+    outline: none;
+}
+@media(max-width: 480px){
+    .contenedor-principal{
+        padding: 10px;
+    }
+    .tarea-item{
+        flex-wrap: wrap;
+    }
+    .tarea-item .tarea1{
+        width: 100%;
+        margin-bottom: 5px;
+        flex-grow: 1;
+        width: calc(100% - 70px);
+    }
+    .tarea-item .tarea2{
+        width: 100%;
+        margin-bottom: 5px;
+        flex-grow: 1;
+        width: calc(100% - 70px);
+    }
+    .tarea-item .tarea3{
+        width: 100%;
+        margin-bottom: 5px;
+        flex-grow: 1;
+        width: calc(100% - 70px);
+    }
+}
+@media(prefers-color-scheme: dark){
+    :root{
+    --bg-color: var(--bg-color-dark);
+    --card-bg-color:var(--card-bg-dark);
+    --text-color:var(--text-color-dark);
+    --input-bg: var(--input-bg-dark);
+    --input-border-color: var(--input-border-dark);
+    }  
+}
